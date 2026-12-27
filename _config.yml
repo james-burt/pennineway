@@ -68,6 +68,18 @@ exclude:
 - alembic-jekyll-theme.gemspec
 - .jekyll-cache
 
+navigation_footer:
+- title: Home
+  url: /
+- title: The Route
+  url: /route/
+- title: Frequently Asked Questions
+  url: /faq/
+- title: Resources
+  url: /resources/
+- title: Myths, Legends and History
+  url: /myths/
+
 navigation_header:
 - title: Home
   url: /

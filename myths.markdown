@@ -31,7 +31,7 @@ This was the location for one of Ashley Jackson's 'Framing the Landscape' pieces
 The ruins at Top Withens are said to be the inspiration for Wuthering Heights in the Emily Bronte novel. The sign placed there is fairly stern about this not being the case, but the site remains a pilgrimage place for lovers of the book.
 
 # Malham
-Malham Tarn is the setting for Charles Kingsley's novel *The Water Babies*, which was inspired by a stay at Malham Tarn House in 1958.
+Malham Tarn is the setting for Charles Kingsley's novel *The Water Babies*, which was inspired by a stay at Malham Tarn House in 1858.
 
 More recently, Malham Cove was used as a filming location for *Harry Potter and the Deadly Hallows*. 
 

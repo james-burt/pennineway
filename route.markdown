@@ -27,11 +27,11 @@ It's a steep climb out of the Calder Valley and onto Heptonstall Moor. On the wa
 |:--:| 
 | *The Dalesman Cafe* |
 
-This section takes walkers from the Peak District to the Yorkshire Dales. The day's route passes through a number of small villages: Lothersdale and Thornton-in-Craven, East Marston and Gargrave. From Lothersdale, the path climbs to Pinhaw Beacon from where Pen-y-ghent can be visible on a clear day. Gargrave includes the famous Dalesman Cafe. From here, the route continues to Malham. It's worth taking the time while here to visit the impressive Gorsdale Scar. 
+This section takes walkers from the Peak District to the Yorkshire Dales. The day's route passes through a number of small villages: Lothersdale and Thornton-in-Craven, East Marston and Gargrave. From Lothersdale, the path climbs to Pinhaw Beacon from where Pen-y-ghent can be visible on a clear day. Gargrave includes the famous Dalesman Cafe. From here, the route continues to Malham. It's worth taking the time while here to visit the impressive Gordale Scar. 
 
 | ![Malham](/assets/malham.jpg) |
 |:--:| 
-| *Gorsdale Scar* |
+| *Gordale Scar* |
 
 # Malham to Horton-in-Ribblesdale (14½ miles)
 The sixth day begins with Malham Cove, one of the hightlights of the Pennine Way. Towards the end of the day is the ascent of Pen-y-ghent (696m/2283ft) before descending into the village of Horton-in-Ribblesdale.
