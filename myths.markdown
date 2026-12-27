@@ -55,7 +55,7 @@ At a height of 21m, High Force is Britain's biggest waterfall. There is another 
 This valley was once thought to be home to Peg Powler, a spirit that dragged children into the water if they came too close to the edge. The froth on some parts of the River Tees was referred to as 'Peg Powler's Suds'.
 
 # Hannah's Meadows
-Hannah Hauxwell (1926-2018) was a farmer who became famous after the 1972 documentary [Too Long a Winter](https://www.youtube.com/watch?v=lC5WeuLHUdU), which described the harsh conditions faced by farmers in the High Pennines. Hauxwell ran Low Birk Hatt farm by herself with no electricity or running water. Later documentaries featured her travelling the world. Hauxwell's farm is now a nature reserve, [Hannah's Meadows](https://en.wikipedia.org/wiki/Hannah%27s_Meadows).
+Hannah Hauxwell (1926-2018) was a farmer who became famous after the 1972 documentary [Too Long a Winter](https://en.wikipedia.org/wiki/Hannah_Hauxwell), which described the harsh conditions faced by farmers in the High Pennines. Hauxwell ran Low Birk Hatt farm by herself with no electricity or running water. Later documentaries featured her travelling the world. Hauxwell's farm is now a nature reserve, [Hannah's Meadows](https://en.wikipedia.org/wiki/Hannah%27s_Meadows).
 
 # Greg's Hut
 Greg's Hut is a 19th century cottage that was renovated in 1969 as a shelter in memory of mountaineer John Gregory. During the Spine Race, this functions as the [highest noodle bar in the UK](https://hillcraftguidedwalking.com/2013/10/06/141-two-men-and-a-dog-and-the-highest-noodle-bar-in-the-uk/).

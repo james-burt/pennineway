@@ -16,7 +16,7 @@ permalink: /resources/
 
 # Package Options
 Various companies provide package options for walking the trail, where all accomodation is booked in advance:
-* [Sherpa](https://www.thepennineway.co.uk/) offer a [baggage transfer service](https://www.sherpavan.com/pennine-way/).
+* Sherpa offer a [baggage transfer service](https://www.sherpavan.com/pennine-way/).
 * [Mac's Adventure](https://www.macsadventure.com) offer [Pennine Way packages](https://www.macsadventure.com/walking-holiday/uk-walking-holiday/england/pennine-way/)
 * [Contour holidays](https://www.contours.co.uk/pennine-way)
 
@@ -43,7 +43,6 @@ Various companies provide package options for walking the trail, where all accom
 * Leeds University Library holds the [Walking Home Archive](https://library.leeds.ac.uk/special-collections/view/1929), consisting of physical and digital materials relating to Simon Armitage's book Walking Home. Some of this material can be [viewed online](https://library.leeds.ac.uk/special-collections/view/1929).
 
 # Other links
-* The [Pennine Way Association](https://www.penninewayassociation.co.uk/) was [closed in 2016](https://www.penninewayassociation.co.uk/pwanews/closure-of-the-pwa-some-votes-of-thanks.html) but their website has been left up for the time being. This includes a 49-item [Pennine Way Bibliography](https://www.penninewayassociation.co.uk/further-reading).
 * Tom Stephenson's article [Wanted - A Long Green Trail](https://www.skyware.co.uk/h2h/wanted.html) (June 22nd 1935) is considered to be initial inspiration for the Pennine Way.
 * [The Spine Race](https://www.thespinerace.com) is said to be the hardest race in Britain, a continuous run along the entire Pennine Way in the depths of Winter.
 
