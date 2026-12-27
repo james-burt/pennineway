@@ -3,10 +3,64 @@ title: false
 styles: true
 ---
 $headingtype: (
-  font-family: '"Merriweather", serif',
+  font-family: '"Merriweather", Georgia, serif',
   regular: 400,
   bold: 500,
   cap-height: 0.25
 ) !default;
 
 @import "alembic";
+
+// Page titles, section headings and photos
+.typeset {
+  h1 {
+    margin-bottom: 1rem;
+  }
+
+  h2 {
+    margin-top: 1.5rem;
+  }
+
+  .figure {
+    margin: 1rem 0 2rem;
+  }
+
+  .figure .caption {
+    color: $bodyColour;
+    font-style: italic;
+    line-height: 1.5;
+    margin: .5rem 0 0;
+    padding: 0;
+  }
+}
+
+// Jump list at the top of a long page
+#markdown-toc {
+  @include breakpoint(break-1) {
+    columns: 2;
+  }
+
+  li {
+    break-inside: avoid;
+  }
+}
+
+// Small screens: menu button on the right, footer links on the left
+@media screen and (max-width: 39.99em) {
+  .header .nav,
+  .footer .nav {
+    width: 100%;
+  }
+
+  .footer .nav {
+    text-align: left;
+  }
+
+  .footer .item--nav {
+    margin-left: 0;
+  }
+
+  .footer .nav a {
+    padding-left: 0;
+  }
+}

@@ -79,6 +79,8 @@ navigation_footer:
   url: /resources/
 - title: Myths, Legends and History
   url: /myths/
+- title: About
+  url: /about/
 
 navigation_header:
 - title: Home
@@ -91,3 +93,5 @@ navigation_header:
   url: /resources/
 - title: Myths & History
   url: /myths/
+- title: About
+  url: /about/

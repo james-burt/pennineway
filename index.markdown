@@ -4,9 +4,7 @@
 
 ---
  
-| ![Pennine Way]({{ "/assets/moors.jpg" | relative_url }}) |
-|:--:|
-| *The Pennine Way* |
+{% include photo.html image="/assets/moors.jpg" alt="A path of stone slabs leading across open moorland under a cloudy sky" %}
  
 
 The Pennine Way is a 268-mile national trail from Edale to Kirk Yetholm, just the other side of the Scottish border. It opened in 1965 and was the UK's first such trail.
